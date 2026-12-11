@@ -6,7 +6,7 @@ Personal portfolio for lab instrumentation, scientific software, and web design 
 
 The site includes 19 engineering case studies, five Brightside case studies, a searchable engineering project library, and a 22-page lab portfolio PDF. The Brightside case studies include the live studio site and four public demo presentations.
 
-The checked-in HTML, CSS, and JavaScript are the published site. Serve this directory with `python -m http.server` for local review. GitHub Pages publishes the root of `main`.
+The checked-in HTML, CSS, and JavaScript are the published site. Open `index.html` in a browser to review the local copy, or serve this directory with `python -m http.server` to preview it over HTTP. GitHub Pages publishes the root of `main`.
 
 ## Visual assets
 
