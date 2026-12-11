@@ -140,52 +140,6 @@
     });
   }
 
-  const tabList = document.querySelector('[data-hero-tabs]');
-  const heroTabs = [...(tabList?.querySelectorAll('button[data-hero-tab][aria-controls]') || [])];
-  const heroPanels = heroTabs.map((button) => document.getElementById(button.getAttribute('aria-controls')));
-
-  if (heroTabs.length > 1 && heroPanels.every(Boolean) && new Set(heroPanels).size === heroTabs.length) {
-    function activateTab(index) {
-      for (const [position, button] of heroTabs.entries()) {
-        const selected = position === index;
-        button.setAttribute('aria-selected', String(selected));
-        button.tabIndex = selected ? 0 : -1;
-        heroPanels[position].hidden = !selected;
-      }
-    }
-
-    tabList.setAttribute('role', 'tablist');
-    for (const [index, button] of heroTabs.entries()) {
-      const panel = heroPanels[index];
-      button.id ||= `hero-tab-${panel.id}`;
-      button.setAttribute('role', 'tab');
-      panel.setAttribute('role', 'tabpanel');
-      panel.setAttribute('aria-labelledby', button.id);
-      if (!panel.hasAttribute('tabindex')) panel.tabIndex = 0;
-
-      button.addEventListener('click', () => activateTab(index));
-      button.addEventListener('keydown', (event) => {
-        if (event.altKey || event.ctrlKey || event.metaKey) return;
-
-        let next;
-        switch (event.key) {
-          case 'ArrowLeft': next = (index + heroTabs.length - 1) % heroTabs.length; break;
-          case 'ArrowRight': next = (index + 1) % heroTabs.length; break;
-          case 'Home': next = 0; break;
-          case 'End': next = heroTabs.length - 1; break;
-          default: return;
-        }
-        event.preventDefault();
-        activateTab(next);
-        heroTabs[next].focus();
-      });
-    }
-
-    const initial = heroTabs.findIndex((button) => button.getAttribute('aria-selected') === 'true');
-    activateTab(Math.max(initial, 0));
-    tabList.hidden = false;
-  }
-
   const reveals = document.querySelectorAll('[data-reveal]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -210,6 +164,7 @@
   }
 
   const progress = document.querySelector('.scroll-progress');
+  const hero = document.querySelector('.home .hero');
   if (progress) {
     let frame;
     function updateProgress() {
@@ -217,6 +172,9 @@
       const scrollable = root.scrollHeight - root.clientHeight;
       const fraction = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
       progress.style.setProperty('--scroll-progress', fraction);
+      if (hero && header) {
+        header.toggleAttribute('data-over-hero', hero.getBoundingClientRect().bottom > header.offsetHeight);
+      }
     }
 
     function requestProgressUpdate() {

@@ -7,17 +7,21 @@
 }
 
 :root {
-  color-scheme: dark;
-  --bg: #111815;
-  --surface: #19221d;
-  --raised: #202b24;
-  --ink: #f5f5e9;
-  --muted: #b4c0b5;
-  --accent: #defc9a;
-  --line: #3b4b40;
+  color-scheme: light;
+  --bg: #f6f8fa;
+  --surface: #e8eff4;
+  --raised: #dfe9f0;
+  --ink: #152333;
+  --muted: #425766;
+  --accent: #8b4e0c;
+  --amber: #ffba43;
+  --line: #a7bac7;
+  --navy: #253544;
+  --on-navy: #f8fbfe;
+  --header-height: 4.65rem;
   --heading: Manrope, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
-  --gutter: clamp(1.25rem, 5.4vw, 5.75rem);
+  --gutter: clamp(1.25rem, 3.15vw, 4.5rem);
   --ease: cubic-bezier(.2, .75, .18, 1);
   font-family: var(--heading);
   color: var(--ink);
@@ -29,9 +33,9 @@
 [hidden] { display: none !important; }
 body { margin: 0; line-height: 1.6; }
 h1, h2, h3, p, figure { margin: 0; }
-h1, h2, h3 { line-height: 1.1; letter-spacing: -.06em; }
-h2 { font-size: clamp(2.45rem, 5.3vw, 5rem); font-weight: 700; }
-h3 { font-size: clamp(1.3rem, 2.3vw, 1.85rem); font-weight: 700; }
+h1, h2, h3 { line-height: 1.1; letter-spacing: -.045em; }
+h2 { font-size: clamp(2.2rem, 4.25vw, 4.35rem); font-weight: 580; }
+h3 { font-size: clamp(1.25rem, 2.15vw, 1.75rem); font-weight: 650; }
 img { display: block; max-width: 100%; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }

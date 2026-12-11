@@ -10,7 +10,7 @@ The checked-in HTML, CSS, and JavaScript are the published site. Open `index.htm
 
 ## Visual assets
 
-- `assets/laser-bench-hero.webp` is a smaller WebP export of the existing lab portfolio photograph, `assets/laser-bench.jpg`.
+- `assets/optics-bench-hero.webp`, `assets/optics-bench-mobile.webp`, and `assets/optics-bench-detail.webp` are desktop, phone, and close-up crops of the September 4 lab notebook photograph also published as `assets/laser-bench.jpg`. The homepage uses the real Brightside demo capture listed below.
 - `assets/brightside/brightside.webp` captures the [live Brightside homepage](https://brightsideblueprints.com/).
 - `assets/brightside/ember-and-olive.webp` and `northline.webp` are resized from the [studio's restaurant preview](https://brightsideblueprints.com/assets/images/ember-preview.webp) and [home services preview](https://brightsideblueprints.com/assets/images/northline-preview.webp).
 - `assets/brightside/westbreak.webp` and `counter.webp` are resized from the [studio's Westbreak plans preview](https://brightsideblueprints.com/assets/systems/westbreak-plans.webp) and [Juniper menu preview](https://brightsideblueprints.com/assets/systems/juniper-menu.webp). Both use fictional demo data.
