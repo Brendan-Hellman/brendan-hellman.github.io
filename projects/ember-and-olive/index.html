@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ember &amp; Olive | Brendan P. Hellman</title>
+  <meta name="description" content="A restaurant website for an imagined neighborhood dining room, with an interactive opening scene, a dinner menu, and a reservation preview.">
+  <meta name="theme-color" content="#111815">
+  <link rel="canonical" href="https://brendan-hellman.github.io/projects/ember-and-olive/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ember &amp; Olive | Brendan P. Hellman">
+  <meta property="og:description" content="A restaurant website for an imagined neighborhood dining room, with an interactive opening scene, a dinner menu, and a reservation preview.">
+  <meta property="og:url" content="https://brendan-hellman.github.io/projects/ember-and-olive/">
+  <meta property="og:image" content="https://brendan-hellman.github.io/assets/brightside/ember-and-olive.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../base.css">
+  <link rel="stylesheet" href="../../site.css">
+  <script src="../../site.js" defer></script>
+</head>
+<body class="web-case">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../" aria-label="Brendan P. Hellman home">
+        <span class="mark" aria-hidden="true">BH</span>
+        <span>Brendan P. Hellman</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="../../#brightside">Web work</a>
+        <a href="../../#projects">Lab work</a>
+        <a href="../../#about">About</a>
+        <a href="../../#contact">Contact</a>
+        <a class="button small" href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Lab portfolio <span aria-hidden="true">↓</span></a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" tabindex="-1" class="case-main">
+    <div class="case-breadcrumb">
+      <a href="../../#brightside"><span aria-hidden="true">←</span> Brightside projects</a>
+    </div>
+
+    <section class="case-intro" aria-labelledby="case-title">
+      <p class="eyebrow">Restaurant website concept</p>
+      <h1 id="case-title">Ember &amp; Olive</h1>
+      <span class="status">Interactive demo</span>
+      <p class="case-summary">A restaurant website for an imagined neighborhood dining room, with an interactive opening scene, a dinner menu, and a reservation preview.</p>
+      <div class="tools">
+          <span>Editorial layouts</span>
+          <span>Canvas 2D</span>
+          <span>Page transitions</span>
+          <span>Form validation</span>
+      </div>
+    </section>
+
+    <section class="case-gallery" aria-label="Project image">
+      <figure class="primary-image">
+        <a class="image-button" href="../../assets/brightside/ember-and-olive.webp" data-zoom data-caption="The opening scene introduces the dining room before visitors move to the menu or visit page." aria-label="Enlarge Ember &amp; Olive screenshot">
+          <img src="../../assets/brightside/ember-and-olive.webp" alt="Ember &amp; Olive homepage with candlelit dinner photography and navigation for the menu, kitchen, and visit pages" width="1120" height="700" fetchpriority="high" decoding="async">
+          <span aria-hidden="true">Enlarge ↗</span>
+        </a>
+        <figcaption>The opening scene introduces the dining room before visitors move to the menu or visit page.</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-body" aria-label="Project details" data-reveal>
+      <div class="case-narrative">
+          <h2>Designing the visit</h2>
+          <p>I built the site around the decisions a guest makes before dinner. Visitors can browse the menu, read about the kitchen, check the hours, and preview a reservation.</p>
+          <h2>Building the transitions</h2>
+          <p>I used a frame atlas made from licensed fire footage to give scene and page changes a burn-away transition. Canvas 2D and CSS masks render the effect. The demo also supports reduced motion, normal browser history, and direct links to each page.</p>
+          <h2>Previewing a reservation</h2>
+          <p>The form checks the guest’s details, future dates and times, and the restaurant’s closure day. Visitors can review their entries and return to edit them.</p>
+      </div>
+      <aside class="case-aside" aria-label="Project status and links">
+        <div class="case-scope">
+          <h2>Project status</h2>
+          <p>Ember &amp; Olive is fictional. Reservation details stay on the page as a preview.</p>
+          <a class="button" href="https://brightsideblueprints.com/demos/restaurant/">Explore the restaurant demo <span aria-hidden="true">↗</span></a>
+        </div>
+      </aside>
+    </section>
+
+    <div class="case-end">
+      <a href="../../#brightside">See more Brightside projects <span aria-hidden="true">↗</span></a>
+      <a href="mailto:bhellma22@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Brendan P. Hellman</span>
+      <a href="../../#brightside">Web work</a>
+      <a href="../../#projects">Lab work</a>
+      <a href="mailto:bhellma22@gmail.com">Email <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <dialog id="image-dialog" aria-label="Enlarged project image">
+    <button class="close-image button small" type="button" aria-label="Close enlarged image">Close <span aria-hidden="true">×</span></button>
+    <figure><img id="large-image" alt=""><figcaption id="large-caption"></figcaption></figure>
+  </dialog>
+</body>
+</html>
