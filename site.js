@@ -6,6 +6,15 @@
   const menu = header?.querySelector('.nav-toggle');
   const nav = menu && document.getElementById(menu.getAttribute('aria-controls'));
 
+  // Keep explicit filenames for offline copies. On the web, use the sitemap URLs.
+  if (location.protocol === 'https:' || location.protocol === 'http:') {
+    for (const link of document.querySelectorAll('a[href*="index.html"]')) {
+      if (link.origin === location.origin && link.pathname.endsWith('/index.html')) {
+        link.pathname = link.pathname.replace(/index\.html$/, '');
+      }
+    }
+  }
+
   if (nav) {
     const menuIsOpen = () => menu.getAttribute('aria-expanded') === 'true';
     function setMenuOpen(open) {

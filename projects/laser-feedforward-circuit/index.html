@@ -1,9 +1,74 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Laser feedforward circuit | Brendan P. Hellman</title><meta name="description" content="A feedforward circuit project connecting piezo-voltage changes to the laser-current modulation input. The saved schematic and notebook calculations address adjustable gain, polarity, buffering, and calibration of the required transfer function.">
-<meta name="theme-color" content="#253544"><link rel="canonical" href="https://brendan-hellman.github.io/projects/laser-feedforward-circuit/">
-<meta property="og:type" content="website"><meta property="og:title" content="Laser feedforward circuit | Brendan P. Hellman"><meta property="og:description" content="A feedforward circuit project connecting piezo-voltage changes to the laser-current modulation input. The saved schematic and notebook calculations address adjustable gain, polarity, buffering, and calibration of the required transfer function."><meta property="og:url" content="https://brendan-hellman.github.io/projects/laser-feedforward-circuit/"><meta property="og:image" content="https://brendan-hellman.github.io/assets/feedforward-schematic.png">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../base.css?v=photo-led"><link rel="stylesheet" href="../../site.css?v=photo-led"><script src="../../site.js?v=photo-led" defer></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Laser Feedforward Circuit Design in KiCad | Brendan P. Hellman</title>
+  <meta name="description" content="My in-progress laser feedforward design links piezo voltage to current modulation. Explore the KiCad schematic and gain calculations.">
+  <meta name="author" content="Brendan P. Hellman">
+  <meta name="theme-color" content="#253544">
+  <link rel="canonical" href="https://brendan-hellman.github.io/projects/laser-feedforward-circuit/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Brendan P. Hellman">
+  <meta property="og:title" content="Laser Feedforward Circuit Design in KiCad | Brendan P. Hellman">
+  <meta property="og:description" content="My in-progress laser feedforward design links piezo voltage to current modulation. Explore the KiCad schematic and gain calculations.">
+  <meta property="og:url" content="https://brendan-hellman.github.io/projects/laser-feedforward-circuit/">
+  <meta property="og:image" content="https://brendan-hellman.github.io/assets/feedforward-schematic.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1800">
+  <meta property="og:image:height" content="1101">
+  <meta property="og:image:alt" content="KiCad schematic for the laser feedforward circuit and its adjustable gain stage">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../base.css?v=photo-led">
+  <link rel="stylesheet" href="../../site.css?v=portfolio-2">
+  <script src="../../site.js?v=portfolio-2" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://brendan-hellman.github.io/projects/laser-feedforward-circuit/#case-study",
+      "url": "https://brendan-hellman.github.io/projects/laser-feedforward-circuit/",
+      "headline": "Laser feedforward circuit",
+      "description": "My in-progress laser feedforward design links piezo voltage to current modulation. Explore the KiCad schematic and gain calculations.",
+      "image": "https://brendan-hellman.github.io/assets/feedforward-schematic.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendan-hellman.github.io/#person",
+        "name": "Brendan P. Hellman",
+        "url": "https://brendan-hellman.github.io/"
+      },
+      "mainEntityOfPage": "https://brendan-hellman.github.io/projects/laser-feedforward-circuit/",
+      "isPartOf": {
+        "@id": "https://brendan-hellman.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Lab projects",
+          "item": "https://brendan-hellman.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Laser feedforward circuit",
+          "item": "https://brendan-hellman.github.io/projects/laser-feedforward-circuit/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../../index.html" aria-label="Brendan P. Hellman home"><span class="mark" aria-hidden="true">BH</span><span>Brendan P. Hellman</span></a>
@@ -17,7 +82,7 @@
     </nav>
   </div>
   <div class="scroll-progress" aria-hidden="true"></div>
-</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ELECTRONICS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ELECTRONICS</p><h1 id="case-title">Laser feedforward circuit</h1><span class="status">Circuit design / in progress</span><p class="case-summary">A feedforward circuit project connecting piezo-voltage changes to the laser-current modulation input. The saved schematic and notebook calculations address adjustable gain, polarity, buffering, and calibration of the required transfer function.</p><div class="tools"><span>KiCad</span><span>Analog electronics</span><span>Feedforward</span><span>Calibration</span><span>Transfer functions</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/feedforward-schematic.png" data-zoom data-caption="Schematic exported from the saved KiCad design; the PCB work file has no valid board outline." aria-label="Enlarge image: Schematic exported from the saved KiCad design; the PCB work file has no valid board outline."><img src="../../assets/feedforward-schematic.png" alt="Schematic exported from the saved KiCad design; the PCB work file has no valid board outline." ><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Schematic exported from the saved KiCad design; the PCB work file has no valid board outline.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Developed a KiCad schematic with an OPA4134-based signal chain, supply regulation, and named test points.</li><li>Derived the gain relationship from piezo tuning, driver response, the divider ratio, and potentiometer setting.</li></ul><h2>Deliverables</h2><ul><li>KiCad schematic, PCB work file, and custom footprint</li><li>Notebook equations and resistor-value/calibration notes</li></ul><h2>Recorded outcome</h2><p>The archive captures a useful circuit-development stage: a detailed schematic and transfer-function calculation with the final calibration-dependent resistor value still open.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>OPA4134</strong><span>Signal-chain component</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>The saved PCB is unfinished: native rendering reports a missing or malformed outline. No fabricated or validated feedforward board is claimed.</p><h2>Credit & context</h2><p>The project includes inherited lab circuit techniques and external laser-system references; this presentation focuses on the saved adaptation and calculations.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>Feedforward  Circuit V1.kicad_sch</li><li>Feedforward  Circuit V1.kicad_pcb</li><li>2026-09-01.md</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../laser-collimation-and-characterization/index.html"><span>← PREVIOUS PROJECT</span><strong>Laser collimation and characterization</strong></a><a href="../laser-diode-protection-pcb/index.html"><span>NEXT PROJECT →</span><strong>Laser-diode protection PCB</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
+</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ELECTRONICS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ELECTRONICS</p><h1 id="case-title">Laser feedforward circuit</h1><span class="status">Circuit design / in progress</span><p class="case-summary">A feedforward circuit project connecting piezo-voltage changes to the laser-current modulation input. The saved schematic and notebook calculations address adjustable gain, polarity, buffering, and calibration of the required transfer function.</p><div class="tools"><span>KiCad</span><span>Analog electronics</span><span>Feedforward</span><span>Calibration</span><span>Transfer functions</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/feedforward-schematic.png" data-zoom data-caption="Schematic exported from the saved KiCad design; the PCB work file has no valid board outline." aria-label="Enlarge image: Schematic exported from the saved KiCad design; the PCB work file has no valid board outline."><img src="../../assets/feedforward-schematic.png" alt="KiCad schematic for the laser feedforward circuit and its adjustable gain stage" width="1800" height="1101"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Schematic exported from the saved KiCad design; the PCB work file has no valid board outline.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Developed a KiCad schematic with an OPA4134-based signal chain, supply regulation, and named test points.</li><li>Derived the gain relationship from piezo tuning, driver response, the divider ratio, and potentiometer setting.</li></ul><h2>Deliverables</h2><ul><li>KiCad schematic, PCB work file, and custom footprint</li><li>Notebook equations and resistor-value/calibration notes</li></ul><h2>Recorded outcome</h2><p>The archive captures a useful circuit-development stage: a detailed schematic and transfer-function calculation with the final calibration-dependent resistor value still open.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>OPA4134</strong><span>Signal-chain component</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>The saved PCB is unfinished: native rendering reports a missing or malformed outline. No fabricated or validated feedforward board is claimed.</p><h2>Credit & context</h2><p>The project includes inherited lab circuit techniques and external laser-system references; this presentation focuses on the saved adaptation and calculations.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>Feedforward  Circuit V1.kicad_sch</li><li>Feedforward  Circuit V1.kicad_pcb</li><li>2026-09-01.md</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../laser-collimation-and-characterization/index.html"><span>← PREVIOUS PROJECT</span><strong>Laser collimation and characterization</strong></a><a href="../laser-diode-protection-pcb/index.html"><span>NEXT PROJECT →</span><strong>Laser-diode protection PCB</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
   <div class="footer-inner">
     <span>Brendan P. Hellman</span>
     <a href="../../index.html#projects">Lab work</a>

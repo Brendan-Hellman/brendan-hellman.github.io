@@ -1,9 +1,74 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Laser-diode protection PCB | Brendan P. Hellman</title><meta name="description" content="A compact surface-mount implementation of a published laser-diode protection circuit. The KiCad project preserves the source reference and makes the external laser, driver, and cathode test-point connections explicit.">
-<meta name="theme-color" content="#253544"><link rel="canonical" href="https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/">
-<meta property="og:type" content="website"><meta property="og:title" content="Laser-diode protection PCB | Brendan P. Hellman"><meta property="og:description" content="A compact surface-mount implementation of a published laser-diode protection circuit. The KiCad project preserves the source reference and makes the external laser, driver, and cathode test-point connections explicit."><meta property="og:url" content="https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/"><meta property="og:image" content="https://brendan-hellman.github.io/assets/protection-board.png">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../base.css?v=photo-led"><link rel="stylesheet" href="../../site.css?v=photo-led"><script src="../../site.js?v=photo-led" defer></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Laser Diode Protection PCB in KiCad | Brendan P. Hellman</title>
+  <meta name="description" content="See how I adapted a published laser diode protection circuit into a 50 × 40 mm surface-mount PCB layout in KiCad, with labeled connection pads.">
+  <meta name="author" content="Brendan P. Hellman">
+  <meta name="theme-color" content="#253544">
+  <link rel="canonical" href="https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Brendan P. Hellman">
+  <meta property="og:title" content="Laser Diode Protection PCB in KiCad | Brendan P. Hellman">
+  <meta property="og:description" content="See how I adapted a published laser diode protection circuit into a 50 × 40 mm surface-mount PCB layout in KiCad, with labeled connection pads.">
+  <meta property="og:url" content="https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/">
+  <meta property="og:image" content="https://brendan-hellman.github.io/assets/protection-board.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1488">
+  <meta property="og:image:height" content="984">
+  <meta property="og:image:alt" content="KiCad rendering of the 50 × 40 mm laser diode protection PCB with simplified component geometry">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../base.css?v=photo-led">
+  <link rel="stylesheet" href="../../site.css?v=portfolio-2">
+  <script src="../../site.js?v=portfolio-2" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/#case-study",
+      "url": "https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/",
+      "headline": "Laser-diode protection PCB",
+      "description": "See how I adapted a published laser diode protection circuit into a 50 × 40 mm surface-mount PCB layout in KiCad, with labeled connection pads.",
+      "image": "https://brendan-hellman.github.io/assets/protection-board.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendan-hellman.github.io/#person",
+        "name": "Brendan P. Hellman",
+        "url": "https://brendan-hellman.github.io/"
+      },
+      "mainEntityOfPage": "https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/",
+      "isPartOf": {
+        "@id": "https://brendan-hellman.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Lab projects",
+          "item": "https://brendan-hellman.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Laser-diode protection PCB",
+          "item": "https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../../index.html" aria-label="Brendan P. Hellman home"><span class="mark" aria-hidden="true">BH</span><span>Brendan P. Hellman</span></a>
@@ -17,7 +82,7 @@
     </nav>
   </div>
   <div class="scroll-progress" aria-hidden="true"></div>
-</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ELECTRONICS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ELECTRONICS</p><h1 id="case-title">Laser-diode protection PCB</h1><span class="status">Adapted schematic + PCB</span><p class="case-summary">A compact surface-mount implementation of a published laser-diode protection circuit. The KiCad project preserves the source reference and makes the external laser, driver, and cathode test-point connections explicit.</p><div class="tools"><span>KiCad</span><span>SMD layout</span><span>Circuit adaptation</span><span>External wiring</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/protection-board.png" data-zoom data-caption="3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent." aria-label="Enlarge image: 3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent."><img src="../../assets/protection-board.png" alt="3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent." ><span aria-hidden="true">Enlarge ↗</span></a><figcaption>3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Recreated the thesis schematic and laid out a 50 by 40 mm PCB with labeled external pads.</li><li>Documented the off-board laser connection, driver connection, and component/package checks in the design.</li></ul><h2>Deliverables</h2><ul><li>KiCad schematic and routed PCB</li><li>Custom solder-pad footprint and symbol library</li></ul><h2>Recorded outcome</h2><p>The design artifact translates a published protection network into a connector-free board layout that can be reviewed alongside its real-world wiring.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>50 × 40 mm</strong><span>Saved board size</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>The design specifies generic SMD packages and calls for part-rating, pinout, and housing-bond verification. Fabrication and protection performance are not established.</p><h2>Credit & context</h2><p>Circuit source: Eric B. Norrgard thesis, Appendix G, Figure G.2, printed page 270; explicitly credited in the saved schematic.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>Protection circuit V1.kicad_sch</li><li>Protection circuit V1.kicad_pcb</li><li>SolderWire_2x_SMD_2x4mm.kicad_mod</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../laser-feedforward-circuit/index.html"><span>← PREVIOUS PROJECT</span><strong>Laser feedforward circuit</strong></a><a href="../crystal-spectroscopy-platform-planning/index.html"><span>NEXT PROJECT →</span><strong>Crystal-spectroscopy platform planning</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
+</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ELECTRONICS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ELECTRONICS</p><h1 id="case-title">Laser-diode protection PCB</h1><span class="status">Adapted schematic + PCB</span><p class="case-summary">A compact surface-mount implementation of a published laser-diode protection circuit. The KiCad project preserves the source reference and makes the external laser, driver, and cathode test-point connections explicit.</p><div class="tools"><span>KiCad</span><span>SMD layout</span><span>Circuit adaptation</span><span>External wiring</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/protection-board.png" data-zoom data-caption="3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent." aria-label="Enlarge image: 3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent."><img src="../../assets/protection-board.png" alt="KiCad rendering of the 50 × 40 mm laser diode protection PCB with simplified component geometry" width="1488" height="984"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>3D rendering of the saved 50 x 40 mm PCB. Some component geometry is schematic or absent.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Recreated the thesis schematic and laid out a 50 by 40 mm PCB with labeled external pads.</li><li>Documented the off-board laser connection, driver connection, and component/package checks in the design.</li></ul><h2>Deliverables</h2><ul><li>KiCad schematic and routed PCB</li><li>Custom solder-pad footprint and symbol library</li></ul><h2>Recorded outcome</h2><p>The design artifact translates a published protection network into a connector-free board layout that can be reviewed alongside its real-world wiring.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>50 × 40 mm</strong><span>Saved board size</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>The design specifies generic SMD packages and calls for part-rating, pinout, and housing-bond verification. Fabrication and protection performance are not established.</p><h2>Credit & context</h2><p>Circuit source: Eric B. Norrgard thesis, Appendix G, Figure G.2, printed page 270; explicitly credited in the saved schematic.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>Protection circuit V1.kicad_sch</li><li>Protection circuit V1.kicad_pcb</li><li>SolderWire_2x_SMD_2x4mm.kicad_mod</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../laser-feedforward-circuit/index.html"><span>← PREVIOUS PROJECT</span><strong>Laser feedforward circuit</strong></a><a href="../crystal-spectroscopy-platform-planning/index.html"><span>NEXT PROJECT →</span><strong>Crystal-spectroscopy platform planning</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
   <div class="footer-inner">
     <span>Brendan P. Hellman</span>
     <a href="../../index.html#projects">Lab work</a>

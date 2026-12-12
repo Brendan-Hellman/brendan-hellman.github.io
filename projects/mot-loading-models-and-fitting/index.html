@@ -1,9 +1,74 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MOT-loading models and fitting | Brendan P. Hellman</title><meta name="description" content="Python translations of a Mathematica MOT-loading model, combining differential-equation solving with weighted nonlinear fitting. Saved notebooks preserve model overlays and residual plots for both algebraic and coupled-ODE approaches.">
-<meta name="theme-color" content="#253544"><link rel="canonical" href="https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/">
-<meta property="og:type" content="website"><meta property="og:title" content="MOT-loading models and fitting | Brendan P. Hellman"><meta property="og:description" content="Python translations of a Mathematica MOT-loading model, combining differential-equation solving with weighted nonlinear fitting. Saved notebooks preserve model overlays and residual plots for both algebraic and coupled-ODE approaches."><meta property="og:url" content="https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/"><meta property="og:image" content="https://brendan-hellman.github.io/assets/mot-fit.png">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../base.css?v=photo-led"><link rel="stylesheet" href="../../site.css?v=photo-led"><script src="../../site.js?v=photo-led" defer></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MOT Loading Models and Curve Fitting in Python | Brendan P. Hellman</title>
+  <meta name="description" content="I translated a Mathematica MOT loading model into Python and used SciPy for numerical integration, weighted curve fitting, and residual analysis.">
+  <meta name="author" content="Brendan P. Hellman">
+  <meta name="theme-color" content="#253544">
+  <link rel="canonical" href="https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Brendan P. Hellman">
+  <meta property="og:title" content="MOT Loading Models and Curve Fitting in Python | Brendan P. Hellman">
+  <meta property="og:description" content="I translated a Mathematica MOT loading model into Python and used SciPy for numerical integration, weighted curve fitting, and residual analysis.">
+  <meta property="og:url" content="https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/">
+  <meta property="og:image" content="https://brendan-hellman.github.io/assets/mot-fit.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="790">
+  <meta property="og:image:height" content="490">
+  <meta property="og:image:alt" content="MOT loading data and fitted model curve from the Python notebook">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../base.css?v=photo-led">
+  <link rel="stylesheet" href="../../site.css?v=portfolio-2">
+  <script src="../../site.js?v=portfolio-2" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/#case-study",
+      "url": "https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/",
+      "headline": "MOT-loading models and fitting",
+      "description": "I translated a Mathematica MOT loading model into Python and used SciPy for numerical integration, weighted curve fitting, and residual analysis.",
+      "image": "https://brendan-hellman.github.io/assets/mot-fit.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendan-hellman.github.io/#person",
+        "name": "Brendan P. Hellman",
+        "url": "https://brendan-hellman.github.io/"
+      },
+      "mainEntityOfPage": "https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/",
+      "isPartOf": {
+        "@id": "https://brendan-hellman.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Lab projects",
+          "item": "https://brendan-hellman.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MOT-loading models and fitting",
+          "item": "https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../../index.html" aria-label="Brendan P. Hellman home"><span class="mark" aria-hidden="true">BH</span><span>Brendan P. Hellman</span></a>
@@ -17,7 +82,7 @@
     </nav>
   </div>
   <div class="scroll-progress" aria-hidden="true"></div>
-</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ANALYSIS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ANALYSIS</p><h1 id="case-title">MOT-loading models and fitting</h1><span class="status">Code + saved analysis</span><p class="case-summary">Python translations of a Mathematica MOT-loading model, combining differential-equation solving with weighted nonlinear fitting. Saved notebooks preserve model overlays and residual plots for both algebraic and coupled-ODE approaches.</p><div class="tools"><span>Python</span><span>SciPy</span><span>NumPy</span><span>Jupyter</span><span>ODEs</span><span>Weighted fitting</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/mot-fit.png" data-zoom data-caption="Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio." aria-label="Enlarge image: Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio."><img src="../../assets/mot-fit.png" alt="Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio." ><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio.</figcaption></figure><figure class=""><a class="image-button" href="../../assets/mot-residual.png" data-zoom data-caption="Cached residual plot for the corresponding saved fit." aria-label="Enlarge image: Cached residual plot for the corresponding saved fit."><img src="../../assets/mot-residual.png" alt="Cached residual plot for the corresponding saved fit." loading="lazy"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Cached residual plot for the corresponding saved fit.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Translated data scaling, model definitions, and numerical integration into Python/SciPy.</li><li>Implemented weighted least-squares fits, covariance-based uncertainties, confidence intervals, and residual analysis, including an eight-parameter fit variant.</li></ul><h2>Deliverables</h2><ul><li>Python scripts and Jupyter notebooks</li><li>Cached model/fit and residual figures</li></ul><h2>Recorded outcome</h2><p>The work makes the modeling workflow inspectable in Python and preserves the distinction between model assumptions, fitted curves, and residual structure.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>8 parameters</strong><span>Dedicated full-fit script</span></div><div class="metric"><strong>ODE + fit</strong><span>Numerical model workflow</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>Figures are saved notebook outputs, not a newly reproduced analysis. Experimental validity and parameter identifiability are not established by the plots alone.</p><h2>Credit & context</h2><p>The scripts explicitly translate an existing Mathematica notebook. Model provenance is retained; the portfolio does not claim original authorship of the underlying physics model.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>mot_loading_equations_python (1).py</li><li>mot_first_8_parameter_fit_simplified.py</li><li>MOT-loading-equationsPythonJupyter.ipynb</li><li>MOT-loading-equationsPythonJupyterv2.ipynb</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../ni-daqmx-hardware-test-utility/index.html"><span>← PREVIOUS PROJECT</span><strong>NI-DAQmx hardware test utility</strong></a><a href="../cryostat-absorption-spectroscopy-layout/index.html"><span>NEXT PROJECT →</span><strong>Cryostat absorption-spectroscopy layout</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
+</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>ANALYSIS</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">ANALYSIS</p><h1 id="case-title">MOT-loading models and fitting</h1><span class="status">Code + saved analysis</span><p class="case-summary">Python translations of a Mathematica MOT-loading model, combining differential-equation solving with weighted nonlinear fitting. Saved notebooks preserve model overlays and residual plots for both algebraic and coupled-ODE approaches.</p><div class="tools"><span>Python</span><span>SciPy</span><span>NumPy</span><span>Jupyter</span><span>ODEs</span><span>Weighted fitting</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/mot-fit.png" data-zoom data-caption="Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio." aria-label="Enlarge image: Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio."><img src="../../assets/mot-fit.png" alt="MOT loading data and fitted model curve from the Python notebook" width="790" height="490"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Cached fit overlay from the saved MOT-loading notebook; the original input dataset was not reloaded for this portfolio.</figcaption></figure><figure class=""><a class="image-button" href="../../assets/mot-residual.png" data-zoom data-caption="Cached residual plot for the corresponding saved fit." aria-label="Enlarge image: Cached residual plot for the corresponding saved fit."><img src="../../assets/mot-residual.png" alt="Residuals for the MOT loading model fit in the saved notebook" loading="lazy" width="790" height="390"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Cached residual plot for the corresponding saved fit.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Translated data scaling, model definitions, and numerical integration into Python/SciPy.</li><li>Implemented weighted least-squares fits, covariance-based uncertainties, confidence intervals, and residual analysis, including an eight-parameter fit variant.</li></ul><h2>Deliverables</h2><ul><li>Python scripts and Jupyter notebooks</li><li>Cached model/fit and residual figures</li></ul><h2>Recorded outcome</h2><p>The work makes the modeling workflow inspectable in Python and preserves the distinction between model assumptions, fitted curves, and residual structure.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-metrics"><div class="metric"><strong>8 parameters</strong><span>Dedicated full-fit script</span></div><div class="metric"><strong>ODE + fit</strong><span>Numerical model workflow</span></div></div><div class="case-scope"><h2>Status & scope</h2><p>Figures are saved notebook outputs, not a newly reproduced analysis. Experimental validity and parameter identifiability are not established by the plots alone.</p><h2>Credit & context</h2><p>The scripts explicitly translate an existing Mathematica notebook. Model provenance is retained; the portfolio does not claim original authorship of the underlying physics model.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>mot_loading_equations_python (1).py</li><li>mot_first_8_parameter_fit_simplified.py</li><li>MOT-loading-equationsPythonJupyter.ipynb</li><li>MOT-loading-equationsPythonJupyterv2.ipynb</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../ni-daqmx-hardware-test-utility/index.html"><span>← PREVIOUS PROJECT</span><strong>NI-DAQmx hardware test utility</strong></a><a href="../cryostat-absorption-spectroscopy-layout/index.html"><span>NEXT PROJECT →</span><strong>Cryostat absorption-spectroscopy layout</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
   <div class="footer-inner">
     <span>Brendan P. Hellman</span>
     <a href="../../index.html#projects">Lab work</a>

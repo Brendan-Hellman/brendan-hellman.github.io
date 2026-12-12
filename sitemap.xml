@@ -1,28 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://brendan-hellman.github.io/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/60-hz-trigger-box/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/alpha-detector-stand/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/analog-input-acquisition-gui/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/coaxial-relay-rack-enclosure/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/cryostat-absorption-spectroscopy-layout/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/crystal-spectroscopy-platform-planning/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/dual-buffer-enclosure-integration/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/extensible-experiment-control-prototype/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/lab-control-integration-and-documentation/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/laser-collimation-and-characterization/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/laser-feedforward-circuit/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/ni-daqmx-hardware-test-utility/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/optical-shutter-mounts/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/shutter-timing-characterization/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/source-region-mounting-systems/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/universal-scientific-camera-gui/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/brightside-blueprints/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/ember-and-olive/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/northline-home-services/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/westbreak-athletics/</loc></url>
-<url><loc>https://brendan-hellman.github.io/projects/juniper-kitchen-counter/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://brendan-hellman.github.io/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/optics-bench-hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/optics-bench-detail.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/60-hz-trigger-box/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/trigger-board.png</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/trigger.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/alpha-detector-stand/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/alpha.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/analog-input-acquisition-gui/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/daq-live.jpg</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/daq-history.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/coaxial-relay-rack-enclosure/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/relay.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/cryostat-absorption-spectroscopy-layout/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/optics.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/crystal-spectroscopy-platform-planning/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/research-roadmap.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/dual-buffer-enclosure-integration/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/buffer-box.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/extensible-experiment-control-prototype/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/axion-architecture.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/lab-control-integration-and-documentation/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/lab-architecture.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/laser-collimation-and-characterization/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/laser-bench.jpg</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/laser-calibration.jpg</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/collimator.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/laser-diode-protection-pcb/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/protection-board.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/laser-feedforward-circuit/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/feedforward-schematic.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/mot-loading-models-and-fitting/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/mot-fit.png</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/mot-residual.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/ni-daqmx-hardware-test-utility/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/nidaq-architecture.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/optical-shutter-mounts/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/shutter.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/pvd.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/shutter-timing-characterization/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/shutter-opening.png</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/shutter-closing.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/source-region-mounting-systems/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/source-prototype.png</image:loc></image:image>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/flange-clamp.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/universal-scientific-camera-gui/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/camera-architecture.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/brightside-blueprints/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/brightside/brightside.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/ember-and-olive/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/brightside/ember-and-olive.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/northline-home-services/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/brightside/northline.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/westbreak-athletics/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/brightside/westbreak.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://brendan-hellman.github.io/projects/juniper-kitchen-counter/</loc>
+    <image:image><image:loc>https://brendan-hellman.github.io/assets/brightside/counter.webp</image:loc></image:image>
+  </url>
 </urlset>

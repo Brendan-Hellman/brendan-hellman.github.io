@@ -1,9 +1,74 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PVD chamber print mockup | Brendan P. Hellman</title><meta name="description" content="A physical-scale mockup workflow for a PVD chamber assembly. The source set contains the complete CAD, a part representation, and separate left- and right-side STEP exports for downstream fabrication or printing.">
-<meta name="theme-color" content="#253544"><link rel="canonical" href="https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/">
-<meta property="og:type" content="website"><meta property="og:title" content="PVD chamber print mockup | Brendan P. Hellman"><meta property="og:description" content="A physical-scale mockup workflow for a PVD chamber assembly. The source set contains the complete CAD, a part representation, and separate left- and right-side STEP exports for downstream fabrication or printing."><meta property="og:url" content="https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/"><meta property="og:image" content="https://brendan-hellman.github.io/assets/pvd.png">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../base.css?v=photo-led"><link rel="stylesheet" href="../../site.css?v=photo-led"><script src="../../site.js?v=photo-led" defer></script></head><body><a class="skip" href="#main">Skip to content</a>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PVD Chamber CAD Model for 3D Printing | Brendan P. Hellman</title>
+  <meta name="description" content="See how I prepared a SolidWorks PVD chamber assembly for a physical mockup by splitting the model into separate STEP files for 3D printing.">
+  <meta name="author" content="Brendan P. Hellman">
+  <meta name="theme-color" content="#253544">
+  <link rel="canonical" href="https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Brendan P. Hellman">
+  <meta property="og:title" content="PVD Chamber CAD Model for 3D Printing | Brendan P. Hellman">
+  <meta property="og:description" content="See how I prepared a SolidWorks PVD chamber assembly for a physical mockup by splitting the model into separate STEP files for 3D printing.">
+  <meta property="og:url" content="https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/">
+  <meta property="og:image" content="https://brendan-hellman.github.io/assets/pvd.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1025">
+  <meta property="og:image:height" content="830">
+  <meta property="og:image:alt" content="CAD view of the PVD chamber assembly prepared for a scale mockup">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../base.css?v=photo-led">
+  <link rel="stylesheet" href="../../site.css?v=portfolio-2">
+  <script src="../../site.js?v=portfolio-2" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/#case-study",
+      "url": "https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/",
+      "headline": "PVD chamber print mockup",
+      "description": "See how I prepared a SolidWorks PVD chamber assembly for a physical mockup by splitting the model into separate STEP files for 3D printing.",
+      "image": "https://brendan-hellman.github.io/assets/pvd.png",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendan-hellman.github.io/#person",
+        "name": "Brendan P. Hellman",
+        "url": "https://brendan-hellman.github.io/"
+      },
+      "mainEntityOfPage": "https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/",
+      "isPartOf": {
+        "@id": "https://brendan-hellman.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Lab projects",
+          "item": "https://brendan-hellman.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PVD chamber print mockup",
+          "item": "https://brendan-hellman.github.io/projects/pvd-chamber-print-mockup/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="../../index.html" aria-label="Brendan P. Hellman home"><span class="mark" aria-hidden="true">BH</span><span>Brendan P. Hellman</span></a>
@@ -17,7 +82,7 @@
     </nav>
   </div>
   <div class="scroll-progress" aria-hidden="true"></div>
-</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>MECHANICAL</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">MECHANICAL</p><h1 id="case-title">PVD chamber print mockup</h1><span class="status">CAD + print preparation</span><p class="case-summary">A physical-scale mockup workflow for a PVD chamber assembly. The source set contains the complete CAD, a part representation, and separate left- and right-side STEP exports for downstream fabrication or printing.</p><div class="tools"><span>SolidWorks</span><span>STEP</span><span>Model preparation</span><span>3D printing</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/pvd.png" data-zoom data-caption="Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print." aria-label="Enlarge image: Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print."><img src="../../assets/pvd.png" alt="Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print." ><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Prepared a chamber mockup assembly and a derived part file.</li><li>Separated the geometry into left and right exports, including a right-side variant without the end.</li></ul><h2>Deliverables</h2><ul><li>3D printed PVD mockup.SLDASM</li><li>Native part and three sectional STEP exports</li></ul><h2>Recorded outcome</h2><p>The available deliverable is a set of CAD and split geometry files suitable for reviewing the chamber layout and preparing a physical mockup.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-scope"><h2>Status & scope</h2><p>The folder does not establish completion of the physical print or operation of the represented chamber.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>3D printed PVD mockup.SLDASM</li><li>3D printed PVD mockup-part.SLDPRT</li><li>3D printed PVD mockup right side.STEP</li><li>3D printed PVD mockup left side.STEP</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../dual-buffer-enclosure-integration/index.html"><span>← PREVIOUS PROJECT</span><strong>Dual-buffer enclosure integration</strong></a><a href="../analog-input-acquisition-gui/index.html"><span>NEXT PROJECT →</span><strong>Analog-input acquisition GUI</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
+</header><main id="main" tabindex="-1" class="case-main"><div class="case-breadcrumb"><a href="../../index.html#projects">← Lab projects</a><span>MECHANICAL</span></div><section class="case-intro" aria-labelledby="case-title"><p class="eyebrow">MECHANICAL</p><h1 id="case-title">PVD chamber print mockup</h1><span class="status">CAD + print preparation</span><p class="case-summary">A physical-scale mockup workflow for a PVD chamber assembly. The source set contains the complete CAD, a part representation, and separate left- and right-side STEP exports for downstream fabrication or printing.</p><div class="tools"><span>SolidWorks</span><span>STEP</span><span>Model preparation</span><span>3D printing</span></div></section><section class="case-gallery" aria-label="Project images"><figure class="primary-image"><a class="image-button" href="../../assets/pvd.png" data-zoom data-caption="Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print." aria-label="Enlarge image: Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print."><img src="../../assets/pvd.png" alt="CAD view of the PVD chamber assembly prepared for a scale mockup" width="1025" height="830"><span aria-hidden="true">Enlarge ↗</span></a><figcaption>Saved PVD mockup CAD view; a model of the chamber geometry, not a photograph of a print.</figcaption></figure></section><section class="case-body" data-reveal aria-label="Project details"><div class="case-narrative"><h2>My contribution</h2><ul><li>Prepared a chamber mockup assembly and a derived part file.</li><li>Separated the geometry into left and right exports, including a right-side variant without the end.</li></ul><h2>Deliverables</h2><ul><li>3D printed PVD mockup.SLDASM</li><li>Native part and three sectional STEP exports</li></ul><h2>Recorded outcome</h2><p>The available deliverable is a set of CAD and split geometry files suitable for reviewing the chamber layout and preparing a physical mockup.</p></div><aside class="case-aside" aria-label="Project status and context"><div class="case-scope"><h2>Status & scope</h2><p>The folder does not establish completion of the physical print or operation of the represented chamber.</p></div></aside></section><details class="case-artifacts"><summary>Selected project artifacts</summary><ul><li>3D printed PVD mockup.SLDASM</li><li>3D printed PVD mockup-part.SLDPRT</li><li>3D printed PVD mockup right side.STEP</li><li>3D printed PVD mockup left side.STEP</li></ul></details><nav class="case-pagination" aria-label="Adjacent projects"><a href="../dual-buffer-enclosure-integration/index.html"><span>← PREVIOUS PROJECT</span><strong>Dual-buffer enclosure integration</strong></a><a href="../analog-input-acquisition-gui/index.html"><span>NEXT PROJECT →</span><strong>Analog-input acquisition GUI</strong></a></nav><div class="case-end"><p>Have a question about this project?</p><a href="mailto:bhellma22@gmail.com">Get in touch ↗</a><a href="../../downloads/Brendan_Hellman_Lab_Portfolio.pdf" download>Download the full portfolio ↓</a></div></main><footer class="site-footer">
   <div class="footer-inner">
     <span>Brendan P. Hellman</span>
     <a href="../../index.html#projects">Lab work</a>
